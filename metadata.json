@@ -1,0 +1,11 @@
+{
+  "name": "Fox Impostor 2.0",
+  "description": "Um jogo social de dedução e estratégia com IA generativa para temas infinitos.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-Powered Content",
+    "Persistent Progression"
+  ]
+}
